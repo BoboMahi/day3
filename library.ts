@@ -19,7 +19,6 @@ const availableTitles: string[] = books
 console.log("Dostupne knjige: " + availableTitles.join(", "));
 
 const oldTitles: number = books.filter(book => book.year < 1950).length;
-
 console.log("Knjige prije 1950: " + oldTitles)
 
 const sum: number = books.reduce((sum, book) => sum + book.year, 0);
