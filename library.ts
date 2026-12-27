@@ -1,8 +1,9 @@
+export { };
 interface Book {
-    title: string;
-    author: string;
-    year: number;
-    available: boolean;
+  title: string;
+  author: string;
+  year: number;
+  available: boolean;
 }
 
 
